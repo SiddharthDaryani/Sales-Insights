@@ -1,4 +1,4 @@
-from typing import TypedDict, Annotated, List, Dict
+from typing import TypedDict, Annotated, List
 from langgraph.graph.message import add_messages
 
 class AgentState(TypedDict):
@@ -10,6 +10,4 @@ class AgentState(TypedDict):
     chart_type: str
     error: str
     retry_count: int
-    table_summary: Dict[str, str]  # NEW: Summary of tables used
-    suitable_charts: List[str]      # NEW: List of suitable chart types
-    intent: str                     # NEW: forecast or historical
+    intent: str            # "historical" or "forecast"
